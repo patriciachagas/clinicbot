@@ -1,0 +1,21 @@
+{
+    "versao": "1.0",
+    "conversas": [
+        {
+            "mensagens": [ "oi", "olá"],
+            "resposta": "Olá, sou o robô de atendimento da clínica veterinária. Como posso te ajudar?"
+        },
+        {
+            "mensagens": ["bom dia"],
+            "resposta": "Bom dia, sou o robô de atendimento da clínica veterinária. Como posso te ajudar?"
+        },
+        {
+            "mensagens": ["boa tardeS"],
+            "resposta": "Boa tarde, sou o robô de atendimento da clínica veterinária. Como posso te ajudar?"
+        },
+        {
+            "mensagens": ["boa noite"],
+            "resposta": "Boa noite, sou o robô de atendimento da clínica veterinária. Como posso te ajudar?"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "versao": "1.0",
+    "conversas": [
+        {
+            "mensagens": ["onde a clínica veterinária está localizada?", "onde fica a clínica veterinária?", "Qual é o endereço da clínica?"],
+            "resposta": "A clínica esta localizado na avenida São Geraldo, 1125, Alto Maron, Vitoria da Conquista"
+        },
+        {
+            "mensagens": ["qual é o horário de funcionamento da clínica?", "que horas fica aberto a clínica?" , "Que horas a clínica abre" ],
+            "resposta": "Estamos abertos de segunda a sexta-feira, das 8h às 18h, e aos sábados, das 8h às 14h."
+        },
+        {
+            "mensagens": ["quais são os serviços oferecido pela clínica", "quais tipos de serviços a clinica oferece", "Que atendimentos vocês disponibilizam na clínica veterinária?"],
+            "resposta": "Nossos serviços incluem consultas regulares, vacinação, exames laboratoriais, radiologia, ultrassonografia e cirurgias. Também temos um atendimento especializado para pets idosos e acompanhamento nutricional."
+        }
+    ]
+}

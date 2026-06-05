@@ -1,0 +1,13 @@
+{
+    "conversas": [
+        {
+            "mensagens": [ "como faço para agendar uma consulta?", "Quero marcar uma consulta, como faço?", "Onde posso agendar uma consulta" ],
+            "resposta": "Para agendar uma consulta, você pode ligar para o número (77) 3424-2045 ou acessar nosso site."
+        },
+        {
+            "mensagens": [ "qual o valor de uma consulta?", "Quanto custa uma consulta?", "Vocês poderiam informar o valor da consulta?" ],
+            "resposta": "O preço da consulta depende do tipo de serviço e da especialidade do veterinário. Fale conosco para mais detalhes!"
+        }    
+        
+    ]
+}
